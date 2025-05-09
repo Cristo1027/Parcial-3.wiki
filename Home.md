@@ -6,7 +6,7 @@ Este proyecto es un juego de cartas en red diseñado para dos jugadores. Utiliza
 
 1. [[Estructura del Código]]
 2. [[Clases y Funcionalidades]]
-3. [[Uso]]
+3. [[Instalación y Uso]]
 4. [[Contribuciones]]
 5. [[Licencia]]
 
