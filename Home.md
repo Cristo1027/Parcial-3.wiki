@@ -4,16 +4,9 @@ Este proyecto es un juego de cartas en red diseñado para dos jugadores. Utiliza
 
 ## Índice
 
-Estructura del Código
-Clases y Funcionalidades
-Carta
-Jugador
-Mazo
-Tablero
-Servidor
-Cliente
-Cómo Jugar
-Compilación y Ejecución
-Contribuciones
-Licencia
+[[Estructura del Código]]
+[[Clases y Funcionalidades]]
+[[Uso]]
+[[Contribuciones]]
+[[Licencia]]
 
