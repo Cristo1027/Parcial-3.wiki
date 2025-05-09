@@ -64,4 +64,6 @@ El código está organizado en varios archivos, cada uno de los cuales contiene 
 - **Descripción**: Permite a los jugadores conectarse al servidor y jugar.
 - **Métodos**:
   - `start_client()`: Inicia el cliente y permite al jugador interactuar con el juego.
+
+
 ![diagrama de clase 3](https://github.com/user-attachments/assets/a6cf6cc2-752b-4e55-bac2-2629d2c6417e)
