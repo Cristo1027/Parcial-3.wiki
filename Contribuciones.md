@@ -1,4 +1,4 @@
-# Contribuciones
+#Como hacerlo
 
 Las contribuciones son bienvenidas. Si deseas contribuir, sigue estos pasos:
 
