@@ -4,9 +4,9 @@ Este proyecto es un juego de cartas en red diseñado para dos jugadores. Utiliza
 
 ## Índice
 
-[[Estructura del Código]]
-[[Clases y Funcionalidades]]
-[[Uso]]
-[[Contribuciones]]
-[[Licencia]]
+1. [[Estructura del Código]]
+2. [[Clases y Funcionalidades]]
+3. [[Uso]]
+4. [[Contribuciones]]
+5. [[Licencia]]
 
