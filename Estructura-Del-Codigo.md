@@ -1,4 +1,4 @@
-# Estructura del Código
+## Estructura del Código
 
 El código está organizado en varios archivos, cada uno de los cuales contiene una clase o funcionalidad específica. A continuación se describen las clases principales y sus responsabilidades.
 
